@@ -1,0 +1,52 @@
+plant_name,plant_family,toxicity_level,is_famine_food
+Bee borage,Boraginaceae,Low/Culinary,False
+Belladonna / Deadly nightshade,Solanaceae,Highly Toxic / Restricted,False
+Blackberry,Rosaceae,Low/Culinary,False
+Bogbean,Menyanthaceae,Low,False
+Burdock,Asteraceae,Low,False
+Cabbage,Brassicaceae,Low/Culinary,False
+Carrageen moss,Gigartinaceae,Low/Culinary,False
+Chamomile,Asteraceae,Low,False
+Charlock,Brassicaceae,Low,True
+Cloves,Myrtaceae,Low,False
+Comfrey / 'Knit bones',Boraginaceae,Medium (Caution),False
+Dandelion,Asteraceae,Low/Culinary,False
+Dock,Polygonaceae,Low,True
+Dulse,Palmariaceae,Low/Culinary,False
+Early purple orchid,Orchidaceae,Low,False
+Elder flowers,Caprifoliaceae,Low (Flowers),False
+Feverfew,Asteraceae,Low,False
+Flax,Linaceae,Low,False
+Foxglove / 'Fairy fingers',Scrophulariaceae,Highly Toxic,False
+Furze / Gorse,Fabaceae,Low,False
+Garlic (wild and cultivated),Liliaceae,Low/Culinary,False
+Gooseberry bush,Grossulariaceae,Low,False
+Hart’s tongue fern,Aspleniaceae,Low,False
+Hemlock,Apiaceae,Highly Toxic,False
+House leek,Crassulaceae,Low,False
+Ivy,Araliaceae,Low,False
+Kelp,Phaeophyceae,Low/Culinary,False
+Meadowsweet,Rosaceae,Low,False
+Nettles,Urticaceae,Low/Culinary,True
+Oats,Poaceae,Low/Culinary,False
+Onion,Lilliaceae,Low/Culinary,False
+Peas,Fabaceae,Low/Culinary,False
+Peppermint,Lamiaceae,Low/Culinary,False
+Ribwort plantain,Plantaginaceae,Low,False
+Greater plantain,Plantaginaceae,Low,False
+Potato,Solanaceae,Low/Culinary,False
+Primrose,Primulaceae,Low,False
+Red clover,Fabaceae,Low,False
+Senna,Fabaceae,Medium (Laxative),False
+Silverweed,Rosaceae,Low,True
+Sloe / Blackthorn,Rosaceae,Low,False
+Spearmint,Lamiaceae,Low/Culinary,False
+St. John's Wort,Clusiaceae,Low,False
+Peat moss / Turf,Sphagnaceae,Low,False
+Wood sorrel / shamrock,Oxalidaceae,Low,False
+Water lobelia,Campanulaceae,Low,False
+Yarrow,Asteraceae,Low,False
+Aloe vera,Asphodelaceae,Low,False
+Lavender oil,Lamiaceae,Low,False
+Evening primrose oil,Onagraceae,Low,False
+Arnica,Asteraceae,Low (Homeopathic),False

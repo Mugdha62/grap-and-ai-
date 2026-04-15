@@ -1,0 +1,29 @@
+plant,ailment,category
+Burdock,boil,Skin
+Burdock,arthritis,Pain
+Burdock,rheumatism,Pain
+Carrageen moss,arthritis,Pain
+Carrageen moss,rheumatism,Pain
+Carrageen moss,cough,Respiratory
+Cloves,cold,Respiratory
+Dulse,cough,Respiratory
+Elder flowers,cold,Respiratory
+Feverfew,arthritis,Pain
+Feverfew,rheumatism,Pain
+Garlic (wild and cultivated),cold,Respiratory
+Garlic (wild and cultivated),congestion,Respiratory
+Hart’s tongue fern,burn,Skin
+Ivy,boil,Skin
+Kelp,arthritis,Pain
+Kelp,rheumatism,Pain
+Nettles,boil,Skin
+Onion,cold,Respiratory
+Peppermint,stomach,Digestive
+Ribwort plantain,wound,Skin
+Greater plantain,wound,Skin
+Red clover,cough,Respiratory
+Spearmint,stomach,Digestive
+St. John's Wort,depression,Emotional
+Yarrow,cold,Respiratory
+Yarrow,rheumatism,Pain
+Aloe vera,burn,Skin
